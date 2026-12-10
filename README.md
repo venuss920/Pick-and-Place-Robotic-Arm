@@ -187,4 +187,4 @@ The original timed gripper actuation and arm gear ratio are configurable.
 
 ## License
 
-This project is distributed under the MIT License. See `LICENSE`.
+This project should not be distributed.
