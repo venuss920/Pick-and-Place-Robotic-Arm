@@ -1,5 +1,5 @@
 # LEGO Mindstorms EV3 Pick-and-Place Robot
-
+MATLAB · LEGO EV3 · Robotics · Inverse Kinematics · Motor Control · Objective C
 A modular MATLAB control project for a three-motor LEGO Mindstorms EV3 robotic arm. The software implements Cartesian-to-joint inverse kinematics, touch-sensor homing, encoder-feedback motor positioning, gripper actuation, predefined station transfers, and an arbitrary-coordinate transfer routine.
 <img width="1176" height="669" alt="image" src="https://github.com/user-attachments/assets/0167a96e-344b-419a-bc50-19d0a7b32f68" />
 
