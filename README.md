@@ -15,7 +15,7 @@ A modular MATLAB control project for a three-motor LEGO Mindstorms EV3 robotic a
 - Basic unit tests for inverse-kinematics calculations.
 
 
-## Results Demonstration
+## Project and Results Demonstration
 https://github.com/user-attachments/assets/6aefc88f-7592-468b-bd3e-a5b9e6197fe6
 
 ## System architecture
